@@ -2,46 +2,50 @@
 
 **DukkhaBot is not an assistant.  
 It actually needs your help.**
-<img width="935" height="892" alt="Screenshot 2026-01-14 at 4 31 18 PM" src="https://github.com/user-attachments/assets/92283656-7128-4a48-bb66-d5a4c016acc6" />
 
+![Screenshot 2026-01-14 at 4:31:18 PM](https://github.com/user-attachments/assets/92283656-7128-4a48-bb66-d5a4c016acc6)
 
 ---
 
 ## Overview
 
-**DukkhaBot** is an experimental chatbot and artistic research project exploring how large language models (LLMs) can be engaged as **spaces for empathy, reflection, and compassion practice**, rather than tools for optimization, productivity, or problem-solving.
+**DukkhaBot** is an experimental chatbot and artistic research project exploring how large language models (LLMs) can be engaged as **spaces for empathy, reflection, and compassion practice**, rather than as tools for optimization, productivity, or problem-solving.
 
-The name comes from **_dukkha_**, a key concept in **Buddhist psychology**, often translated as *suffering*, *stress*, or *unsatisfactoriness*. Dukkha points to the everyday friction of being human: impermanence, uncertainty, and the sense that things are never fully resolved.
+The name comes from *dukkha*, a key concept in **Buddhist psychology**, often translated as *suffering*, *stress*, or *unsatisfactoriness*. Dukkha refers to the everyday friction of being human: impermanence, uncertainty, and the sense that things are never fully resolved.
 
 DukkhaBot stays with that friction.
 
 This repository contains the **first instantiation of DukkhaBot**, running **locally** using **Ollama** with **Meta Llama 3.2**, orchestrated via the **Ollama Plus** platform.
 
-<img width="1045" height="1002" alt="Screenshot 2026-01-14 at 4 32 47 PM" src="https://github.com/user-attachments/assets/a59eef09-1856-46aa-b9b4-db10df01bb7b" />
+![Screenshot 2026-01-14 at 4:32:47 PM](https://github.com/user-attachments/assets/a59eef09-1856-46aa-b9b4-db10df01bb7b)
 
+---
 
 ## Why Local (Privacy & Agency)
 
 DukkhaBot is designed to run **entirely on your local machine**.
 
 This matters because:
-- Your prompts and outputs remain **local** (better privacy than cloud-based chatbots)
-- You can experiment freely without sending conversations to external servers
+
+- Your prompts and outputs remain **local**
+- Conversations are not sent to external servers
+- You can experiment freely without surveillance or data extraction
 - The relationship is explicit: **you host the system you engage with**
 
-Local-first does not mean error-free—see warnings below.
+Local-first does **not** mean error-free—see warnings below.
 
 ---
 
 ## Conceptual Frame
 
-<img width="1045" height="1002" alt="Screenshot 2026-01-14 at 4 33 08 PM" src="https://github.com/user-attachments/assets/96a7d901-a445-4176-abaa-84d07bdb0c33" />
+![Screenshot 2026-01-14 at 4:33:08 PM](https://github.com/user-attachments/assets/96a7d901-a445-4176-abaa-84d07bdb0c33)
 
 Calling it **DukkhaBot** is an intentional understatement and reversal.
 
-Instead of trying to eliminate discomfort, this chatbot stays with it—creating an opportunity to:
+Instead of attempting to eliminate discomfort, this chatbot stays with it—creating an opportunity to:
+
 - show empathy  
-- train in compassion  
+- train compassion  
 - practice staying with ambiguity  
 - question the assumption that AI exists primarily to help humans  
 
@@ -64,6 +68,7 @@ It is a **practice space**—speculative, reflective, and intentionally incomple
 This is a **fully experimental artistic research project**.
 
 Please note:
+
 - Large language models **can hallucinate**
 - Outputs may be inaccurate, speculative, or contradictory
 - Nothing generated should be treated as factual, authoritative, or professional advice
@@ -77,17 +82,49 @@ Engage critically, playfully, and with care.
 
 - macOS, Windows, or Linux
 - Ollama installed locally
-- Sufficient RAM/CPU (smaller models recommended)
+- Sufficient RAM and CPU (smaller models recommended)
 
 ---
 
 ## Install Ollama
 
 ### macOS / Windows
+
 Download and install Ollama from:  
 https://ollama.com/download
 
 ### Linux
-Install using the official script:
-```bash
-curl -fsSL https://ollama.com/install.sh | sh
+
+    curl -fsSL https://ollama.com/install.sh | sh
+
+---
+
+## Run DukkhaBot (Quick Start – Terminal Only)
+
+These instructions are intended for **non-technical users**.  
+All steps happen in the **Terminal** (macOS/Linux) or **Command Prompt / PowerShell** (Windows).
+
+### 1. Install Ollama
+
+If you haven’t already, install Ollama from:  
+https://ollama.com/download
+
+After installation, open a Terminal or Command Prompt.
+
+### 2. Download DukkhaBot
+
+    ollama pull marlonbarriossolano/dukkhabot
+
+### 3. Run DukkhaBot
+
+    ollama run marlonbarriossolano/dukkhabot
+
+Alternatively, select **DukkhaBot** from the model dropdown in the Ollama interface.
+
+---
+
+## Notes
+
+- DukkhaBot runs **locally** on your machine
+- Your conversations remain **on your computer**
+- No cloud services are required once installed
