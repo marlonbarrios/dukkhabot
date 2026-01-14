@@ -34,6 +34,8 @@ This matters because:
 
 Local-first does **not** mean error-free—see warnings below.
 
+[Model in Ollama](https://ollama.com/marlonbarriossolano/dukkhabot)
+
 ---
 
 ## Conceptual Frame
@@ -110,6 +112,9 @@ If you haven’t already, install Ollama from:
 https://ollama.com/download
 
 After installation, open a Terminal or Command Prompt.
+
+
+
 
 ### 2. Download DukkhaBot
 
